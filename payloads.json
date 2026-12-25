@@ -20,12 +20,64 @@
       "description": "Standalone private ShadowMountPlus 1.7beta11 with PS5 14.23 ShellCore offsets and pmap support",
       "filename": "shadowmountplus.elf",
       "version": "1.7beta11-14.23.2",
+      "url": "https://github.com/Fenix46/ShadowMountPlus-14.23/releases/download/1.7beta11-14.23.2/shadowmountplus.elf",
+      "author": "Fenix46",
+      "source": "https://github.com/Fenix46/ShadowMountPlus-14.23",
+      "last_update": "2026-12-25",
+      "checksum": "daa33717855bfb01d3ba25142472e7840c1c6e56946015364bb8b107e210c63e",
+      "details_url": "https://raw.githubusercontent.com/Fenix46/ShadowMountPlus-14.23/main/README.md"
+    },
+    {
+      "id": "fenix46-shadowmountplus-14.23",
+      "name": "ShadowMountPlus-14.23",
+      "description": "Standalone private ShadowMountPlus 1.7beta11 with PS5 14.23 ShellCore offsets and pmap support",
+      "filename": "shadowmountplus.elf",
+      "version": "1.7beta11-14.23.2",
       "url": "https://raw.githubusercontent.com/muse-alfouzan/ahmad-payloads-catalog/main/files/shadowmountplus.elf",
       "author": "Fenix46",
       "source": "https://github.com/Fenix46/ShadowMountPlus-14.23",
       "last_update": "2026-12-25",
       "checksum": "daa33717855bfb01d3ba25142472e7840c1c6e56946015364bb8b107e210c63e",
       "details_url": "https://raw.githubusercontent.com/Fenix46/ShadowMountPlus-14.23/main/README.md"
+    },
+    {
+      "id": "earthonion-garlic-savemgr",
+      "name": "garlic-savemgr",
+      "description": "A Local Save Manager for your PS5",
+      "filename": "garlic-savemgr.elf",
+      "version": "2.0.8-sdk050",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk050/garlic-savemgr.elf",
+      "author": "earthonion",
+      "source": "https://github.com/earthonion/garlic-savemgr",
+      "last_update": "2026-12-24",
+      "checksum": "17019fda76c51bcd149adee92b6641d82aa4d27b039e03b90093e2d7d38bf5e4",
+      "details_url": "https://raw.githubusercontent.com/earthonion/garlic-savemgr/main/README.md"
+    },
+    {
+      "id": "drakmor-nanodns",
+      "name": "nanoDNS",
+      "description": "Playstation 4/5 DNS proxy server",
+      "filename": "nanodns-ps4.elf",
+      "version": "0.4a",
+      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns-ps4.elf",
+      "author": "drakmor",
+      "source": "https://github.com/drakmor/nanoDNS",
+      "last_update": "2026-12-24",
+      "checksum": "fc53eeb9365470c3f54e76401b9d09d4c70e47453753f96ea820213246d7534f",
+      "details_url": "https://raw.githubusercontent.com/drakmor/nanoDNS/main/README.md"
+    },
+    {
+      "id": "drakmor-nanodns",
+      "name": "nanoDNS",
+      "description": "Playstation 4/5 DNS proxy server",
+      "filename": "nanodns.elf",
+      "version": "0.4a",
+      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
+      "author": "drakmor",
+      "source": "https://github.com/drakmor/nanoDNS",
+      "last_update": "2026-12-24",
+      "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
+      "details_url": "https://raw.githubusercontent.com/drakmor/nanoDNS/main/README.md"
     }
   ]
 }
