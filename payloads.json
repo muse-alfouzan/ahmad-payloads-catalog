@@ -28,19 +28,6 @@
       "details_url": "https://raw.githubusercontent.com/Fenix46/ShadowMountPlus-14.23/main/README.md"
     },
     {
-      "id": "fenix46-shadowmountplus-14.23",
-      "name": "ShadowMountPlus-14.23",
-      "description": "Standalone private ShadowMountPlus 1.7beta11 with PS5 14.23 ShellCore offsets and pmap support",
-      "filename": "shadowmountplus.elf",
-      "version": "1.7beta11-14.23.2",
-      "url": "https://raw.githubusercontent.com/muse-alfouzan/ahmad-payloads-catalog/main/files/shadowmountplus.elf",
-      "author": "Fenix46",
-      "source": "https://github.com/Fenix46/ShadowMountPlus-14.23",
-      "last_update": "2026-12-25",
-      "checksum": "daa33717855bfb01d3ba25142472e7840c1c6e56946015364bb8b107e210c63e",
-      "details_url": "https://raw.githubusercontent.com/Fenix46/ShadowMountPlus-14.23/main/README.md"
-    },
-    {
       "id": "earthonion-garlic-savemgr",
       "name": "garlic-savemgr",
       "description": "A Local Save Manager for your PS5",

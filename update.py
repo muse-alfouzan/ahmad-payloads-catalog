@@ -24,6 +24,7 @@ for owner,repo in REPOS:
                 data=urllib.request.urlopen(a["browser_download_url"]).read()
                 digest=hashlib.sha256(data).hexdigest()
             payloads.append({"id":f"{owner.lower()}-{repo.lower()}","name":repo,"description":info.get("description") or repo,"filename":a["name"],"version":rel["tag_name"].lstrip("v"),"url":a["browser_download_url"],"author":owner,"source":f"https://github.com/{owner}/{repo}","last_update":rel["published_at"][:10],"checksum":digest,"details_url":f"https://raw.githubusercontent.com/{owner}/{repo}/{info.get('default_branch','main')}/README.md"})
+seen=set(); payloads=[p for p in payloads if not (p["id"] in seen or seen.add(p["id"]))]
 out={"name":"Ahmad Payloads","payloads":payloads}
 open("payloads.json","w").write(json.dumps(out,indent=2)+"\n")
 print(len(payloads),[p["filename"]+" "+p["version"] for p in payloads])
