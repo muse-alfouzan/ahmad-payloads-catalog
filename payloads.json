@@ -52,6 +52,19 @@
       "last_update": "2026-12-24",
       "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
       "details_url": "https://raw.githubusercontent.com/drakmor/nanoDNS/main/README.md"
+    },
+    {
+      "id": "itsjokerzz-nexhen",
+      "name": "nexHEN",
+      "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
+      "filename": "nexHEN-PS5.elf",
+      "version": "1.50",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
+      "author": "ItsJokerZz",
+      "source": "https://github.com/ItsJokerZz/nexHEN",
+      "last_update": "2026-12-25",
+      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
+      "details_url": "https://raw.githubusercontent.com/ItsJokerZz/nexHEN/release/README.md"
     }
   ]
 }
