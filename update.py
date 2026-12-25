@@ -14,11 +14,11 @@ for owner,repo in REPOS:
             data=urllib.request.urlopen(a["browser_download_url"]).read()
             z=zipfile.ZipFile(io.BytesIO(data))
             for n in z.namelist():
-                if n.lower().endswith((".elf",".bin")):
+                if n.lower().endswith((".elf",".bin")) and "ps4" not in n.lower():
                     blob=z.read(n); os.makedirs("files",exist_ok=True)
                     fn=os.path.basename(n); open("files/"+fn,"wb").write(blob)
                     payloads.append({"id":f"{owner.lower()}-{repo.lower()}","name":repo,"description":info.get("description") or repo,"filename":fn,"version":rel["tag_name"].lstrip("v"),"url":f"https://raw.githubusercontent.com/muse-alfouzan/ahmad-payloads-catalog/main/files/{fn}","author":owner,"source":f"https://github.com/{owner}/{repo}","last_update":rel["published_at"][:10],"checksum":hashlib.sha256(blob).hexdigest(),"details_url":f"https://raw.githubusercontent.com/{owner}/{repo}/{info.get('default_branch','main')}/README.md"})
-        if a["name"].lower().endswith((".elf",".bin")):
+        if a["name"].lower().endswith((".elf",".bin")) and "ps4" not in a["name"].lower():
             digest=(a.get("digest") or "").replace("sha256:","")
             if not digest:
                 data=urllib.request.urlopen(a["browser_download_url"]).read()
