@@ -4,14 +4,14 @@
     {
       "id": "fenix46-kstuff-ng-14.23",
       "name": "kstuff-ng-14.23",
-      "description": "PS5 14.23 kstuff-ng no-TF (history from mja00/kstuff-ng feat/14.00-no-tf) + 14.23 fixes/diagnostics",
+      "description": "PS5 14.xx kstuff-ng (history from mja00/kstuff-ng feat/14.00-no-tf)",
       "filename": "kstuff.elf",
-      "version": "0.1.3",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.23/releases/download/v0.1.3/kstuff.elf",
+      "version": "0.1.4",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.4/kstuff.elf",
       "author": "Fenix46",
       "source": "https://github.com/Fenix46/kstuff-ng-14.23",
       "last_update": "2026-12-25",
-      "checksum": "c84ffeb09eb91c861d4a9ea523dd4c4c8237e04781242c1ec89237f33dd8b6b5",
+      "checksum": "f8bcdcb34d06631cdc307df6a4b5aab83c09bb1fc6eb839470f4ddfbea02f4d9",
       "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.23/main/README.md"
     },
     {
@@ -32,12 +32,12 @@
       "name": "garlic-savemgr",
       "description": "A Local Save Manager for your PS5",
       "filename": "garlic-savemgr.elf",
-      "version": "2.0.8-sdk050",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk050/garlic-savemgr.elf",
+      "version": "2.0.8-sdk-src",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf",
       "author": "earthonion",
       "source": "https://github.com/earthonion/garlic-savemgr",
-      "last_update": "2026-12-24",
-      "checksum": "17019fda76c51bcd149adee92b6641d82aa4d27b039e03b90093e2d7d38bf5e4",
+      "last_update": "2026-12-25",
+      "checksum": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
       "details_url": "https://raw.githubusercontent.com/earthonion/garlic-savemgr/main/README.md"
     },
     {
