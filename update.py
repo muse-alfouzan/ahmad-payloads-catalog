@@ -1,0 +1,29 @@
+import json, urllib.request, hashlib, os, zipfile, io
+REPOS=[("Fenix46","kstuff-ng-14.23"),("Fenix46","ShadowMountPlus-14.23")]
+def get(u):
+    req=urllib.request.Request(u,headers={"Accept":"application/vnd.github+json","User-Agent":"ahmad-catalog"})
+    tok=os.environ.get("GH_TOKEN")
+    if tok: req.add_header("Authorization","Bearer "+tok)
+    return json.load(urllib.request.urlopen(req))
+payloads=[]
+for owner,repo in REPOS:
+    rel=get(f"https://api.github.com/repos/{owner}/{repo}/releases/latest")
+    info=get(f"https://api.github.com/repos/{owner}/{repo}")
+    for a in rel.get("assets",[]):
+        if a["name"].lower().endswith(".zip"):
+            data=urllib.request.urlopen(a["browser_download_url"]).read()
+            z=zipfile.ZipFile(io.BytesIO(data))
+            for n in z.namelist():
+                if n.lower().endswith((".elf",".bin")):
+                    blob=z.read(n); os.makedirs("files",exist_ok=True)
+                    fn=os.path.basename(n); open("files/"+fn,"wb").write(blob)
+                    payloads.append({"id":f"{owner.lower()}-{repo.lower()}","name":repo,"description":info.get("description") or repo,"filename":fn,"version":rel["tag_name"].lstrip("v"),"url":f"https://raw.githubusercontent.com/muse-alfouzan/ahmad-payloads-catalog/main/files/{fn}","author":owner,"source":f"https://github.com/{owner}/{repo}","last_update":rel["published_at"][:10],"checksum":hashlib.sha256(blob).hexdigest(),"details_url":f"https://raw.githubusercontent.com/{owner}/{repo}/{info.get('default_branch','main')}/README.md"})
+        if a["name"].lower().endswith((".elf",".bin")):
+            digest=(a.get("digest") or "").replace("sha256:","")
+            if not digest:
+                data=urllib.request.urlopen(a["browser_download_url"]).read()
+                digest=hashlib.sha256(data).hexdigest()
+            payloads.append({"id":f"{owner.lower()}-{repo.lower()}","name":repo,"description":info.get("description") or repo,"filename":a["name"],"version":rel["tag_name"].lstrip("v"),"url":a["browser_download_url"],"author":owner,"source":f"https://github.com/{owner}/{repo}","last_update":rel["published_at"][:10],"checksum":digest,"details_url":f"https://raw.githubusercontent.com/{owner}/{repo}/{info.get('default_branch','main')}/README.md"})
+out={"name":"Ahmad Payloads","payloads":payloads}
+open("payloads.json","w").write(json.dumps(out,indent=2)+"\n")
+print(len(payloads),[p["filename"]+" "+p["version"] for p in payloads])
