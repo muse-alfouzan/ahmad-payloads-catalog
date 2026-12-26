@@ -1,5 +1,5 @@
 import json, urllib.request, hashlib, os, zipfile, io
-REPOS=[("Fenix46","kstuff-ng-14.23"),("Fenix46","ShadowMountPlus-14.23"),("earthonion","garlic-savemgr"),("drakmor","nanoDNS"),("ItsJokerZz","nexHEN"),("re4re43","OneShot"),("HSgod","ViceTuner")]
+REPOS=[("Fenix46","kstuff-ng-14.23"),("Fenix46","ShadowMountPlus-14.23"),("earthonion","garlic-savemgr"),("drakmor","nanoDNS"),("ItsJokerZz","nexHEN"),("re4re43","OneShot"),("HSgod","ViceTuner"),("EchoStretch","kstuff-ng")]
 def get(u):
     req=urllib.request.Request(u,headers={"Accept":"application/vnd.github+json","User-Agent":"ahmad-catalog"})
     tok=os.environ.get("GH_TOKEN")
@@ -14,6 +14,7 @@ for owner,repo in REPOS:
                 rel=r; break
     info=get(f"https://api.github.com/repos/{owner}/{repo}")
     for a in rel.get("assets",[]):
+        if repo=="kstuff-ng" and a["name"]!="kstuff-14xx.elf": continue
         if a["name"].lower().endswith(".zip"):
             data=urllib.request.urlopen(a["browser_download_url"]).read()
             z=zipfile.ZipFile(io.BytesIO(data))
