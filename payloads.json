@@ -95,7 +95,7 @@
     {
       "id": "echostretch-kstuff-ng",
       "name": "kstuff-ng",
-      "description": "kstuff-ng",
+      "description": "Official EchoStretch kstuff-ng for 14.xx incl. 14.23; alternative to Fenix46, GTA VI crashes reported for some on 14.23",
       "filename": "kstuff-14xx.elf",
       "version": "1.06",
       "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
