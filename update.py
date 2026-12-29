@@ -1,5 +1,7 @@
 import json, urllib.request, hashlib, os, zipfile, io
-REPOS=[("Fenix46","kstuff-ng-14.23"),("Fenix46","ShadowMountPlus-14.23"),("earthonion","garlic-savemgr"),("drakmor","nanoDNS"),("ItsJokerZz","nexHEN"),("re4re43","OneShot"),("HSgod","ViceTuner"),("EchoStretch","kstuff-ng")]
+REPOS=[("Fenix46","kstuff-ng-14.23"),("Fenix46","ShadowMountPlus-14.23"),("earthonion","garlic-savemgr"),("drakmor","nanoDNS"),("ItsJokerZz","nexHEN"),("re4re43","OneShot"),("HSgod","ViceTuner"),("EchoStretch","kstuff-ng"),("KacperFR","Kacpers-PS5-Account-Activator"),("Edigax","ps5-14xx-host"),("Andrew-dll","AniketosHEN_2.0")]
+PICK={"ps5-14xx-host":"autoloader","Kacpers-PS5-Account-Activator":"activator","AniketosHEN_2.0":"aniketos"}
+DESC={"AniketosHEN_2.0":"AniketosHEN HEN/Toolbox - WARNING: 14.23-14.42 offsets NOT console-tested by maintainer (tested 13.60); watch only","ps5-14xx-host":"Edigax 14.xx WebKit AutoLoader offline home-screen tile (ElNino) - experimental"}
 def get(u):
     req=urllib.request.Request(u,headers={"Accept":"application/vnd.github+json","User-Agent":"ahmad-catalog"})
     tok=os.environ.get("GH_TOKEN")
@@ -15,6 +17,7 @@ for owner,repo in REPOS:
     info=get(f"https://api.github.com/repos/{owner}/{repo}")
     for a in rel.get("assets",[]):
         if repo=="kstuff-ng" and a["name"]!="kstuff-14xx.elf": continue
+        if repo in PICK and PICK[repo] not in a["name"].lower(): continue
         if a["name"].lower().endswith(".zip"):
             data=urllib.request.urlopen(a["browser_download_url"]).read()
             z=zipfile.ZipFile(io.BytesIO(data))
@@ -22,13 +25,13 @@ for owner,repo in REPOS:
                 if n.lower().endswith((".elf",".bin")) and "ps4" not in n.lower():
                     blob=z.read(n); os.makedirs("files",exist_ok=True)
                     fn=os.path.basename(n); open("files/"+fn,"wb").write(blob)
-                    payloads.append({"id":f"{owner.lower()}-{repo.lower()}","name":repo,"description":info.get("description") or repo,"filename":fn,"version":rel["tag_name"].lstrip("v"),"url":f"https://raw.githubusercontent.com/muse-alfouzan/ahmad-payloads-catalog/main/files/{fn}","author":owner,"source":f"https://github.com/{owner}/{repo}","last_update":rel["published_at"][:10],"checksum":hashlib.sha256(blob).hexdigest(),"details_url":f"https://raw.githubusercontent.com/{owner}/{repo}/{info.get('default_branch','main')}/README.md"})
+                    payloads.append({"id":f"{owner.lower()}-{repo.lower()}","name":repo,"description":DESC.get(repo) or info.get("description") or repo,"filename":fn,"version":rel["tag_name"].lstrip("v"),"url":f"https://raw.githubusercontent.com/muse-alfouzan/ahmad-payloads-catalog/main/files/{fn}","author":owner,"source":f"https://github.com/{owner}/{repo}","last_update":rel["published_at"][:10],"checksum":hashlib.sha256(blob).hexdigest(),"details_url":f"https://raw.githubusercontent.com/{owner}/{repo}/{info.get('default_branch','main')}/README.md"})
         if a["name"].lower().endswith((".elf",".bin")) and "ps4" not in a["name"].lower():
             digest=(a.get("digest") or "").replace("sha256:","")
             if not digest:
                 data=urllib.request.urlopen(a["browser_download_url"]).read()
                 digest=hashlib.sha256(data).hexdigest()
-            payloads.append({"id":f"{owner.lower()}-{repo.lower()}","name":repo,"description":info.get("description") or repo,"filename":a["name"],"version":rel["tag_name"].lstrip("v"),"url":a["browser_download_url"],"author":owner,"source":f"https://github.com/{owner}/{repo}","last_update":rel["published_at"][:10],"checksum":digest,"details_url":f"https://raw.githubusercontent.com/{owner}/{repo}/{info.get('default_branch','main')}/README.md"})
+            payloads.append({"id":f"{owner.lower()}-{repo.lower()}","name":repo,"description":DESC.get(repo) or info.get("description") or repo,"filename":a["name"],"version":rel["tag_name"].lstrip("v"),"url":a["browser_download_url"],"author":owner,"source":f"https://github.com/{owner}/{repo}","last_update":rel["published_at"][:10],"checksum":digest,"details_url":f"https://raw.githubusercontent.com/{owner}/{repo}/{info.get('default_branch','main')}/README.md"})
 seen=set(); payloads=[p for p in payloads if not (p["id"] in seen or seen.add(p["id"]))]
 out={"name":"Ahmad Payloads","payloads":payloads}
 open("payloads.json","w").write(json.dumps(out,indent=2)+"\n")

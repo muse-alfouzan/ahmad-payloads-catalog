@@ -6,12 +6,12 @@
       "name": "kstuff-ng-14.23",
       "description": "PS5 14.xx kstuff-ng (history from mja00/kstuff-ng feat/14.00-no-tf)",
       "filename": "kstuff.elf",
-      "version": "0.1.7",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.7/kstuff.elf",
+      "version": "0.1.8",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf",
       "author": "Fenix46",
       "source": "https://github.com/Fenix46/kstuff-ng-14.23",
-      "last_update": "2026-12-28",
-      "checksum": "f5d7b79fa77aea4f26bdd1396c2c3013f3316b9737ade499bba3ec4a121429da",
+      "last_update": "2026-12-29",
+      "checksum": "01d2ae7ef4a1b4249bb17ac0ae6a6339cd2733dcc59860184d3a61b0f771a0ee",
       "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.23/main/README.md"
     },
     {
@@ -104,6 +104,45 @@
       "last_update": "2026-12-26",
       "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
       "details_url": "https://raw.githubusercontent.com/EchoStretch/kstuff-ng/main/README.md"
+    },
+    {
+      "id": "kacperfr-kacpers-ps5-account-activator",
+      "name": "Kacpers-PS5-Account-Activator",
+      "description": "All-in-one offline PS5 Account Activator & NP Fake Sign-in payload for firmware 14.00-14.42 (14.23 tested)",
+      "filename": "AIO-Activator.elf",
+      "version": "2.2.0-14.xx",
+      "url": "https://github.com/KacperFR/Kacpers-PS5-Account-Activator/releases/download/v2.2.0-14.xx/AIO-Activator.elf",
+      "author": "KacperFR",
+      "source": "https://github.com/KacperFR/Kacpers-PS5-Account-Activator",
+      "last_update": "2026-12-28",
+      "checksum": "5f325eab0167757ed85f38837d016158fd94c754f7879e47d01bc9f61abc20c0",
+      "details_url": "https://raw.githubusercontent.com/KacperFR/Kacpers-PS5-Account-Activator/main/README.md"
+    },
+    {
+      "id": "edigax-ps5-14xx-host",
+      "name": "ps5-14xx-host",
+      "description": "Edigax 14.xx WebKit AutoLoader offline home-screen tile (ElNino) - experimental",
+      "filename": "ps5-14xx-webkit-autoloader-v1.0.9.elf",
+      "version": "ps5-14xx-host-v1.0.9",
+      "url": "https://github.com/Edigax/ps5-14xx-host/releases/download/ps5-14xx-host-v1.0.9/ps5-14xx-webkit-autoloader-v1.0.9.elf",
+      "author": "Edigax",
+      "source": "https://github.com/Edigax/ps5-14xx-host",
+      "last_update": "2026-12-28",
+      "checksum": "ea5918e34ac8d13e1fe94c95e01f78d335d0662361201b936b2f65248c24bcdd",
+      "details_url": "https://raw.githubusercontent.com/Edigax/ps5-14xx-host/main/README.md"
+    },
+    {
+      "id": "andrew-dll-aniketoshen_2.0",
+      "name": "AniketosHEN_2.0",
+      "description": "AniketosHEN HEN/Toolbox - WARNING: 14.23-14.42 offsets NOT console-tested by maintainer (tested 13.60); watch only",
+      "filename": "AniketosHEN.elf",
+      "version": "2.1.3",
+      "url": "https://github.com/Andrew-dll/AniketosHEN_2.0/releases/download/v2.1.3/AniketosHEN.elf",
+      "author": "Andrew-dll",
+      "source": "https://github.com/Andrew-dll/AniketosHEN_2.0",
+      "last_update": "2026-12-25",
+      "checksum": "109dcf096d64789ba963259ffae987e2fe6ff29e661e8889f86aac35f821c9a1",
+      "details_url": "https://raw.githubusercontent.com/Andrew-dll/AniketosHEN_2.0/main/README.md"
     }
   ]
 }
