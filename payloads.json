@@ -148,13 +148,26 @@
       "id": "re4re43-gtaviar",
       "name": "GTAVIAR",
       "description": "GTA VI Arabic (colloquial) AR14 Pro - game 01.003.001 only, PPSA01547/PPSA38500; tested 14.42/13.60, 14.23 NOT confirmed",
-      "filename": "gtaar6_3amy.elf",
+      "filename": "GTA_VI_AR14_PRO_3amy.elf",
       "version": "600",
-      "url": "https://github.com/re4re43/GTAVIAR/releases/download/600/gtaar6_3amy.elf",
+      "url": "https://github.com/re4re43/GTAVIAR/releases/download/600/GTA_VI_AR14_PRO_3amy.elf",
       "author": "re4re43",
       "source": "https://github.com/re4re43/GTAVIAR",
       "last_update": "2026-12-25",
-      "checksum": "f47369ac92e78a375171d9c54ac7f4934b758d6bb930ca2726176e25edfb3b70",
+      "checksum": "9260ea73dfd994d4188a114d5425823ab4bef9e2ff5b36c75c13358cbbe80228",
+      "details_url": "https://raw.githubusercontent.com/re4re43/GTAVIAR/main/README.md"
+    },
+    {
+      "id": "re4re43-gtaviar-500",
+      "name": "GTAVIAR-5.0.0",
+      "description": "GTA VI Arabic unified fusha/colloquial (choose in UI language settings) - developer claims old+new game versions, for 01.002.x; exact 01.002.002 unconfirmed",
+      "filename": "xGTA_ARr102.elf",
+      "version": "5.0.0",
+      "url": "https://github.com/re4re43/GTAVIAR/releases/download/500/xGTA_ARr102.elf",
+      "author": "re4re43",
+      "source": "https://github.com/re4re43/GTAVIAR",
+      "last_update": "2026-12-22",
+      "checksum": "f40ee6e127f2e3c9b595033fc8c1fb790e2997bc94ac8488c9d4b88cae7b984e",
       "details_url": "https://raw.githubusercontent.com/re4re43/GTAVIAR/main/README.md"
     }
   ]
