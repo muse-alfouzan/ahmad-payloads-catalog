@@ -32,12 +32,12 @@
       "name": "garlic-savemgr",
       "description": "A Local Save Manager for your PS5",
       "filename": "garlic-savemgr.elf",
-      "version": "2.0.14",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.14/garlic-savemgr.elf",
+      "version": "2.0.15",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.15/garlic-savemgr.elf",
       "author": "earthonion",
       "source": "https://github.com/earthonion/garlic-savemgr",
       "last_update": "2026-12-30",
-      "checksum": "8112eaa26a0f44782501a63d4ccdfad82bf59d37300f24fcacf9fdfa892ca1ea",
+      "checksum": "a08179a12313d8ef41c4fe9473946f164128d8ffd6297dbcb071569e42a3af01",
       "details_url": "https://raw.githubusercontent.com/earthonion/garlic-savemgr/main/README.md"
     },
     {
