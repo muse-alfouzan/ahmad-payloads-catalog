@@ -1,7 +1,7 @@
 import json, urllib.request, hashlib, os, zipfile, io
-REPOS=[("Fenix46","kstuff-ng-14.23"),("Fenix46","ShadowMountPlus-14.23"),("earthonion","garlic-savemgr"),("drakmor","nanoDNS"),("ItsJokerZz","nexHEN"),("re4re43","OneShot"),("HSgod","ViceTuner"),("EchoStretch","kstuff-ng"),("KacperFR","Kacpers-PS5-Account-Activator"),("Edigax","ps5-14xx-host"),("Andrew-dll","AniketosHEN_2.0")]
-PICK={"ps5-14xx-host":"autoloader","Kacpers-PS5-Account-Activator":"activator","AniketosHEN_2.0":"aniketos"}
-DESC={"kstuff-ng":"Official EchoStretch kstuff-ng for 14.xx incl. 14.23; alternative to Fenix46, GTA VI crashes reported for some on 14.23","AniketosHEN_2.0":"AniketosHEN HEN/Toolbox - WARNING: 14.23-14.42 offsets NOT console-tested by maintainer (tested 13.60); watch only","ps5-14xx-host":"Edigax 14.xx WebKit AutoLoader offline home-screen tile (ElNino) - experimental"}
+REPOS=[("Fenix46","kstuff-ng-14.23"),("Fenix46","ShadowMountPlus-14.23"),("earthonion","garlic-savemgr"),("drakmor","nanoDNS"),("ItsJokerZz","nexHEN"),("re4re43","OneShot"),("HSgod","ViceTuner"),("EchoStretch","kstuff-ng"),("KacperFR","Kacpers-PS5-Account-Activator"),("Edigax","ps5-14xx-host"),("Andrew-dll","AniketosHEN_2.0"),("re4re43","GTAVIAR")]
+PICK={"ps5-14xx-host":"autoloader","Kacpers-PS5-Account-Activator":"activator","AniketosHEN_2.0":"aniketos","GTAVIAR":"3amy"}
+DESC={"kstuff-ng":"Official EchoStretch kstuff-ng for 14.xx incl. 14.23; alternative to Fenix46, GTA VI crashes reported for some on 14.23","AniketosHEN_2.0":"AniketosHEN HEN/Toolbox - WARNING: 14.23-14.42 offsets NOT console-tested by maintainer (tested 13.60); watch only","ps5-14xx-host":"Edigax 14.xx WebKit AutoLoader offline home-screen tile (ElNino) - experimental","GTAVIAR":"GTA VI Arabic (colloquial) AR14 Pro - game 01.003.001 only, PPSA01547/PPSA38500; tested 14.42/13.60, 14.23 NOT confirmed"}
 def get(u):
     req=urllib.request.Request(u,headers={"Accept":"application/vnd.github+json","User-Agent":"ahmad-catalog"})
     tok=os.environ.get("GH_TOKEN")

@@ -6,12 +6,12 @@
       "name": "kstuff-ng-14.23",
       "description": "PS5 14.xx kstuff-ng (history from mja00/kstuff-ng feat/14.00-no-tf)",
       "filename": "kstuff.elf",
-      "version": "0.1.8",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf",
+      "version": "0.1.9",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
       "author": "Fenix46",
       "source": "https://github.com/Fenix46/kstuff-ng-14.23",
-      "last_update": "2026-12-29",
-      "checksum": "01d2ae7ef4a1b4249bb17ac0ae6a6339cd2733dcc59860184d3a61b0f771a0ee",
+      "last_update": "2026-12-30",
+      "checksum": "c5bcd8141fb73ff896644a597ef502380f4c5a3631ca7032f7b27b13a111117b",
       "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.23/main/README.md"
     },
     {
@@ -32,12 +32,12 @@
       "name": "garlic-savemgr",
       "description": "A Local Save Manager for your PS5",
       "filename": "garlic-savemgr.elf",
-      "version": "2.0.12",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.12/garlic-savemgr.elf",
+      "version": "2.0.14",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.14/garlic-savemgr.elf",
       "author": "earthonion",
       "source": "https://github.com/earthonion/garlic-savemgr",
-      "last_update": "2026-12-28",
-      "checksum": "5a85e5a2fa78b0bc8663d9c228fdd8274d6b49220b21c8439c1e124c2e4ac3cc",
+      "last_update": "2026-12-30",
+      "checksum": "8112eaa26a0f44782501a63d4ccdfad82bf59d37300f24fcacf9fdfa892ca1ea",
       "details_url": "https://raw.githubusercontent.com/earthonion/garlic-savemgr/main/README.md"
     },
     {
@@ -143,6 +143,19 @@
       "last_update": "2026-12-25",
       "checksum": "109dcf096d64789ba963259ffae987e2fe6ff29e661e8889f86aac35f821c9a1",
       "details_url": "https://raw.githubusercontent.com/Andrew-dll/AniketosHEN_2.0/main/README.md"
+    },
+    {
+      "id": "re4re43-gtaviar",
+      "name": "GTAVIAR",
+      "description": "GTA VI Arabic (colloquial) AR14 Pro - game 01.003.001 only, PPSA01547/PPSA38500; tested 14.42/13.60, 14.23 NOT confirmed",
+      "filename": "gtaar6_3amy.elf",
+      "version": "600",
+      "url": "https://github.com/re4re43/GTAVIAR/releases/download/600/gtaar6_3amy.elf",
+      "author": "re4re43",
+      "source": "https://github.com/re4re43/GTAVIAR",
+      "last_update": "2026-12-25",
+      "checksum": "f47369ac92e78a375171d9c54ac7f4934b758d6bb930ca2726176e25edfb3b70",
+      "details_url": "https://raw.githubusercontent.com/re4re43/GTAVIAR/main/README.md"
     }
   ]
 }
